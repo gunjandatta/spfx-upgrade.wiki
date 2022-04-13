@@ -1,0 +1,5 @@
+- [[Classic Solution|Step-1]]
+- [[Project Setup|Step-2]]
+- [[Test Solution|Step-3]]
+- [[Create SPFx Solution|Step-4]]
+- [[Upgrade to Teams|Step-5]]
