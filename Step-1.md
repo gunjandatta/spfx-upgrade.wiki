@@ -28,7 +28,16 @@ This file will load the 3rd party libraries required by the solution. It will re
 
 <!-- Custom Solution -->
 <link rel="stylesheet" type="text/css" href="main.css">
-<table id="my-table"></table>
+<table id="my-table">
+    <thead>
+        <th>Name</th>
+        <th>Position</th>
+        <th>Office</th>
+        <th>Age</th>
+        <th>Start Date</th>
+        <th>Salary</th>
+    </thead>
+</table>
 <script type="text/javascript" src="data.js"></script>
 <script type="text/javascript" src="main.js"></script>
 ```
@@ -57,7 +66,8 @@ const DataSource = (function () {
 This file will render get the data and render the datatable.
 
 ```js
-let table = new DataTable('#my-table', {
+// Render the datatable
+$('#my-table').DataTable({
     data: DataSource.getData(),
     columns: [
         { title: "Name", data: "name" },
