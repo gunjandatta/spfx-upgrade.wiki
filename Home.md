@@ -10,16 +10,20 @@ Overview of a simple JavaScript solution using [Datatables.net](https://datatabl
 
 ### [[Project Setup|Step-2]]
 
-Creation of a simple [TypeScript](https://www.typescriptlang.org/) project that will use [WebPack](https://webpack.js.org/) to bundle it into a single JavaScript file.
+Creation of a simple [TypeScript](https://www.typescriptlang.org/) project and download the required 3rd party libraries.
 
-### [[Test Solution|Step-3]]
+### [[Project Configuration|Step-3]]
 
-Test the solution in a SharePoint Online classic page.
+Configure the solution to use [Babel](https://babeljs.io/) and [WebPack](https://webpack.js.org/) to bundle it into a single JavaScript file.
 
-### [[Create SPFx Solution|Step-4]]
+### [[Migrate Code|Step-4]]
+
+Migrate the code to use classes and test the solution in a SharePoint Online classic page.
+
+### [[Create SPFx Solution|Step-5]]
 
 Create a SPFx solution and import the solution.
 
-### [[Upgrade to Teams|Step-5]]
+### [[Upgrade to Teams|Step-6]]
 
 Upgrade the solution to work in Teams.
