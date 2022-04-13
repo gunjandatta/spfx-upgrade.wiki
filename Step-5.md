@@ -152,11 +152,11 @@ From the modern sub-folder of the project, run the ```npm run all``` command to 
 
 #### Upload the App Package
 
-![add spfx package](/gunjandatta/sp-dashboard/wiki/images/addSPFxPackage.png)
+![add spfx package](/gunjandatta/spfx-upgrade/wiki/images/addSPFxPackage.png)
 
 Deploy the solution
 
-![deploy solution](/gunjandatta/sp-dashboard/wiki/images/deploySolution.png)
+![deploy solution](/gunjandatta/spfx-upgrade/wiki/images/deploySolution.png)
 
 _Note - Check the box to enable the solution to be made available on all site collections. This will be required for Teams deployment. If this option isn't available, then we will update the configuration in the next step to ensure we can deploy it to Teams._
 
@@ -168,10 +168,10 @@ If the app wasn't enabled in all site collections, then we will need to add it t
 
 Create a page to demo the solution on. In edit mode, click on the "+" button to add a webpart.
 
-![add spfx webpart](/gunjandatta/sp-dashboard/wiki/images/addSPFxWebPart.png)
+![add spfx webpart](/gunjandatta/spfx-upgrade/wiki/images/addSPFxWebPart.png)
 
 Select the "Dashboard" and the solution will be displayed.
 
-![view table](/gunjandatta/sp-dashboard/wiki/images/viewSPFxWebPart.png)
+![view table](/gunjandatta/spfx-upgrade/wiki/images/viewSPFxWebPart.png)
 
 ### [[Next Step|Step 6]]
