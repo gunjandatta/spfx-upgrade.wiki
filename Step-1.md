@@ -4,7 +4,7 @@ This section will give an overview of the classic solution we will upgrade to SP
 
 ![solution](/gunjandatta/spfx-upgrade/wiki/images/classic-solution.png)
 
-The solution will utilize a content editor webpart which will load the index.html file.
+The solution will utilize a content editor webpart which to load the index.html file.
 
 #### [index.html](/gunjandatta/spfx-upgrade/classic/index.html)
 
