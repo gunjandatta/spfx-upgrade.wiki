@@ -169,6 +169,28 @@ window["MyTableSolution"] = GlobalVariable;
 
 From the command prompt, run `npm run all` to build the solution. The `dist` folder will contain the JS bundled files (dev and prod).
 
+##### Could not load TypeScript Error
+
+If you receive an error saying TypeScript is not available, you can either install it globally or within the solution.
+
+**Global Installation**
+```js
+npm i -g typescript
+```
+
+**Local Installation**
+```js
+npm i --save-dev typescript
+```
+
+##### Can't resolve `popper.js` Error
+
+If you receive an error stating the `popper.js` could not be found, then you will need to include the `popper.js` library. Run the following command to install the library.
+
+```js
+npm i --save popper.js
+```
+
 #### Create Test Page
 
 Access your SharePoint Online tenant and perform the following steps:
