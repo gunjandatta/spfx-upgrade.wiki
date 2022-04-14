@@ -191,6 +191,10 @@ If you receive an error stating the `popper.js` could not be found, then you wil
 npm i --save popper.js
 ```
 
+##### Other Issues Building
+
+[Please submit an issue](/gunjandatta/spfx-upgrade/issues) if you are still having problems building the solution.
+
 #### Create Test Page
 
 Access your SharePoint Online tenant and perform the following steps:
