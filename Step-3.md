@@ -4,7 +4,7 @@
 
 We will go over the configuration files, which will be used to compile and bundle our solution into a single javascript file.
 
-## Update the Project Configuration (modern/package.json)
+## Update the Project Configuration (/gunjandatta/spfx-upgrade/blob/main/modern/package.json)
 
 We will update the project's configuration (package.json) file, which was created in the previous step. Find the properties listed below and update them to match. They will be referenced later on by webpack. The build command will bundle the raw JS, so we can debug the code. The prod command will minify the output.
 
@@ -21,7 +21,7 @@ We will update the project's configuration (package.json) file, which was create
 
 ## Create the Configuration Files
 
-### TypeScript (modern/tsconfig.json)
+### TypeScript (/gunjandatta/spfx-upgrade/blob/main/modern/tsconfig.json)
 
 ```json
 {
@@ -38,7 +38,7 @@ We will update the project's configuration (package.json) file, which was create
 }
 ```
 
-### WebPack (modern/webpack.config.js)
+### WebPack (/gunjandatta/spfx-upgrade/blob/main/modern/webpack.config.js)
 
 The webpack configuration file will reference the dev libraries we downloaded in the previous step. These libraries are used to convert and bundle everything into a single JavaScript file.
 

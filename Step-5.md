@@ -31,7 +31,7 @@ Enter the following options: _(Use default option if not displayed below)_
 
 The clean-up script will delete the SPFx package solution.
 
-### [modern/clean.js](modern/clean.ts)
+### [modern/clean.js](/gunjandatta/spfx-upgrade/blob/main/modern/clean.ts)
 
 ```js
 const path = require("path");
@@ -56,7 +56,7 @@ if (fs.existsSync(srcFile)) {
 
 ## Update Build Process
 
-### [modern/package.json](modern/package.json)
+### [modern/package.json](/gunjandatta/spfx-upgrade/blob/main/modern/package.json)
 
 Update the main package.json build process to include the SPFx solution.
 
@@ -72,7 +72,7 @@ Update the main package.json build process to include the SPFx solution.
 }
 ```
 
-### [spfx/package.json](spfx/package.json)
+### [spfx/package.json](/gunjandatta/spfx-upgrade/blob/main/spfx/package.json)
 
 Update the SPFx package.json build process to include a package option.
 
@@ -89,7 +89,7 @@ Update the SPFx package.json build process to include a package option.
 
 ## Update the SPFx Configuration
 
-### [spfx/config/package-solution.json](spfx/config/package-solution.json)
+### [spfx/config/package-solution.json](/gunjandatta/spfx-upgrade/blob/main/spfx/config/package-solution.json)
 
 Update the location of the package.
 
@@ -101,7 +101,7 @@ Update the location of the package.
 
 ## Reference Classic Solution
 
-## [spfx/src/webparts/Dashboard/DashboardWebPart.ts](spfx/src/webparts/Dashboard/DashboardWebPart.ts)
+## [spfx/src/webparts/Dashboard/DashboardWebPart.ts](/gunjandatta/spfx-upgrade/blob/main/spfx/src/webparts/Dashboard/DashboardWebPart.ts)
 
 ### Reference the Library
 

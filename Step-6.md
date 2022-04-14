@@ -4,7 +4,7 @@
 
 To enable the solution to be made available in Teams, simply update the manifest file.
 
-## spfx/src/webparts/myTable/MyTableWebPart.manifest.json
+## [spfx/src/webparts/myTable/MyTableWebPart.manifest.json](/gunjandatta/spfx-upgrade/blob/main/spfx/src/webparts/myTable/MyTableWebPart.manifest.json)
 
 Update the `supportedHosts` property to include `TeamsTab`.
 
@@ -18,11 +18,11 @@ Update the `supportedHosts` property to include `TeamsTab`.
 
 A `TeamsTab` will allow the user to add the tab to inside a Team channel. A `TeamsPersonalApp` will allow the user to add the app to the main sidebar.
 
-### Skip Feature Deployment (spfx/config/package-solution.json)
+### Skip Feature Deployment (/gunjandatta/spfx-upgrade/blob/main/spfx/config/package-solution.json)
 
 To deploy a solution to Teams, you must set the `skipFeatureDeployment` option to `true`. This will allow the solution to be deployed at the tenant level, which is required to sync to Teams. If you do not set this option, then the `Sync to Teams` option will not be available.
 
-### Increment the Version (spfx/config/package-solution.json)
+### Increment the Version (/gunjandatta/spfx-upgrade/blob/main/spfx/config/package-solution.json)
 
 Increment the `version` number to the next version. Since the solution is already deployed to the app catalog, we will need to increment the version in order to upgrade the existing solution in the app catalog.
 

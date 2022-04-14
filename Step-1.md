@@ -6,7 +6,7 @@ This section will give an overview of the classic solution we will upgrade to SP
 
 The solution will utilize a content editor webpart which to load the index.html file.
 
-#### [index.html](/gunjandatta/spfx-upgrade/classic/index.html)
+#### [index.html](/gunjandatta/spfx-upgrade/blob/main/classic/index.html)
 
 This file will load the 3rd party libraries required by the solution. It will reference the custom solution's JavaScript and CSS files, which will render a datatable to the table element with id `my-table`.
 
@@ -42,7 +42,7 @@ This file will load the 3rd party libraries required by the solution. It will re
 <script type="text/javascript" src="main.js"></script>
 ```
 
-#### [data.js](/gunjandatta/spfx-upgrade/classic/data.js)
+#### [data.js](/gunjandatta/spfx-upgrade/blob/main/classic/data.js)
 
 This file will contain the functions associated with getting data from SharePoint. A global variable called `DataSource` will contain a method `getData` which will return the data for the table.
 
@@ -61,7 +61,7 @@ const DataSource = (function () {
 })();
 ```
 
-#### [main.js](/gunjandatta/spfx-upgrade/classic/main.js)
+#### [main.js](/gunjandatta/spfx-upgrade/blob/main/classic/main.js)
 
 This file will render get the data and render the datatable.
 
@@ -80,7 +80,7 @@ $('#my-table').DataTable({
 });
 ```
 
-#### [main.css](/gunjandatta/spfx-upgrade/classic/main.css)
+#### [main.css](/gunjandatta/spfx-upgrade/blob/main/classic/main.css)
 
 This file will contain the custom CSS to ensure it renders correctly in SharePoint.
 
