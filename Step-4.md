@@ -4,7 +4,7 @@
 
 This section will go over the conversion of the classic code to this modern solution.
 
-#### index.html -> index.ts [index.ts](modern/index.ts)
+#### index.html -> [index.ts](modern/index.ts)
 
 The `index.html` file contains the order of which the libraries are imported. We will do this first in the main TypeScript file.
 
@@ -23,7 +23,7 @@ import "datatables.net-bs4";
 import "./styles.scss";
 ```
 
-#### data.js -> ds.ts [ds.ts](modern/ds.ts)
+#### data.js -> [ds.ts](modern/ds.ts)
 
 ##### Intellisense
 
@@ -82,7 +82,7 @@ export class DataSource {
 }
 ```
 
-#### main.js -> index.ts [dashboard.ts](modern/dashboard.ts)
+#### main.js -> [dashboard.ts](modern/dashboard.ts)
 
 The dashboard solution will render the datatables.net table. We will create a class that takes in the element to render to, and reference the DataSource to load the data. Since we have already loaded the libraries in the main project file, we only need to reference jQuery to render the datatable. The dashboard will reference the data source class to load the data, and render the datatable.
 
@@ -150,7 +150,7 @@ const GlobalVariable = {
 window["MyTableSolution"] = GlobalVariable;
 ```
 
-#### main.css -> styles.scss [index.ts](modern/styles.scss)
+#### main.css -> [styles.scss](modern/styles.scss)
 
 ```scss
 @import "~bootstrap/dist/css/bootstrap.min.css";
