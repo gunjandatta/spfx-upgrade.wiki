@@ -4,7 +4,7 @@
 
 To enable the solution to be made available in Teams, simply update the manifest file.
 
-### [spfx/src/webparts/myTable/MyTableWebPart.manifest.json](/gunjandatta/spfx-upgrade/blob/main/spfx/src/webparts/myTable/MyTableWebPart.manifest.json)
+###  [spfx/src/webparts/myTable/MyTableWebPart.manifest.json](/gunjandatta/spfx-upgrade/blob/main/spfx/src/webparts/myTable/MyTableWebPart.manifest.json)
 
 Update the `supportedHosts` property to include `TeamsTab`.
 
