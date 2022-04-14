@@ -101,9 +101,7 @@ Update the location of the package.
 
 ## Reference Classic Solution
 
-## [spfx/src/webparts/Dashboard/DashboardWebPart.ts](/gunjandatta/spfx-upgrade/blob/main/spfx/src/webparts/Dashboard/DashboardWebPart.ts)
-
-### Reference the Library
+### Reference the Library [spfx/src/webparts/myTable/MyTableWebPart.ts](/gunjandatta/spfx-upgrade/blob/main/spfx/src/webparts/myTable/MyTableWebPart.ts)
 
 We will reference the classic solution's library.
 
