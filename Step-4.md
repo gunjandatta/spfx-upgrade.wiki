@@ -41,9 +41,9 @@ export interface IItem {
 }
 ```
 
-##### Sample Data
+##### [Sample Data](/gunjandatta/spfx-upgrade/blob/main/classic/data.js)
 
-This solution uses sample data, so we will define a constant at the bottom of this file. This will help us understand the main class code.
+This solution uses sample data, so we will define a constant at the bottom of this file. This will help us understand the main class code. Copy the sample data from `data.js` to the array shown below.
 
 ```ts
 // Sample Data
