@@ -134,7 +134,7 @@ public render(): void {
 </table>`;
 
     // Render the application
-    MyTableSolution.render(this.domElement.firstChild, this.context);
+    MyTableSolution.render(this.domElement.querySelector("#my-table"), this.context);
 }
 ```
 
