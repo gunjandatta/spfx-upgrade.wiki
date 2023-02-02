@@ -154,7 +154,7 @@ window["MyTableSolution"] = GlobalVariable;
 
 ```scss
 @import "~bootstrap/dist/css/bootstrap.min.css";
-@import "~datatables.net-bs4/css/dataTables.bootstrap4.min.css";
+@import "~datatables.net-bs4/css/dataTables.bootstrap5.min.css";
 
 #my-table_wrapper {
     margin-top: 30px;

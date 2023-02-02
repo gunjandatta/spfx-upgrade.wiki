@@ -30,12 +30,12 @@ Below are a list of libraries required by the solution. You can search [Node Pac
 * [jquery](https://jquery.com/)
 * [bootstrap](https://github.com/datta-framework/dattatable)
 * [datatables.net](https://datatables.net/)
-* [datatables.net-bs4](https://datatables.net/examples/styling/bootstrap4.html)
+* [datatables.net-bs5](https://datatables.net/examples/styling/bootstrap5.html)
 
 We can specify the version # to ensure we match the version used in the classic solution.
 
 ```
-npm i --save jquery@3.5.1 bootstrap@4.6.1 datatables.net datatables.net-bs4
+npm i --save jquery@3.5.1 bootstrap@4.6.1 datatables.net datatables.net-bs5
 ```
 _The 'i' is for "install"_
 _The '--save' will update the package.json file's "dependencies" property._
